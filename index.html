@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jakobs Lesetagebuch</title>
+  <meta name="description" content="Jeden Tag eine spannende Geschichte – mit Quiz.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="Zum Kalender">
+      <span class="brand-icon" aria-hidden="true">📖</span>
+      <span class="brand-text">Jakobs Lesetagebuch</span>
+    </a>
+    <div class="stats" aria-label="Fortschritt">
+      <span class="stat" title="Tage in Folge gelesen"><span aria-hidden="true">🔥</span> <b id="stat-streak">0</b><span class="stat-label"> in Folge</span></span>
+      <span class="stat" title="Geschichten geschafft"><span aria-hidden="true">⭐</span> <b id="stat-total">0</b><span class="stat-label"> geschafft</span></span>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <p class="loading">Lade …</p>
+  </main>
+
+  <footer class="footer">
+    <p>Jeden Tag eine neue Geschichte. Lies sie ganz, dann wartet das Quiz auf dich.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
