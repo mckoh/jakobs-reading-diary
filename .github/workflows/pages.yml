@@ -15,18 +15,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Code holen
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Geschichten-Dateien prüfen
         run: |
-          set -e
           python3 - <<'EOF'
           import json, os, sys
           index = json.load(open("stories/index.json", encoding="utf-8"))
@@ -48,18 +44,25 @@ jobs:
           EOF
 
       - name: Pages einrichten
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
-      - name: Dateien zusammenpacken
+      - name: Dateien zusammenstellen
         run: |
           mkdir _site
-          cp -r index.html style.css app.js .nojekyll stories _site/
+          cp -r index.html style.css app.js stories _site/
 
       - name: Hochladen
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Veröffentlichen
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
