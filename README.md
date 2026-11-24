@@ -11,11 +11,12 @@ Eine kleine Webseite für GitHub Pages: Jeden Tag gibt es eine spannende Geschic
 
 ## Auf GitHub Pages veröffentlichen
 
-1. Alles in das Repository auf GitHub pushen.
-2. Auf GitHub: **Settings → Pages → Build and deployment**
-   - Source: *Deploy from a branch*
-   - Branch: `main`, Ordner `/ (root)` → **Save**
-3. Nach ein bis zwei Minuten ist die Seite unter `https://<benutzername>.github.io/jakobs-reading-diary/` erreichbar.
+Die Veröffentlichung läuft automatisch über den Workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml):
+
+1. Einmalig auf GitHub: **Settings → Pages → Build and deployment → Source: *GitHub Actions***
+2. Bei jedem Push auf `main` prüft der Workflow die Geschichten-Dateien (fehlende Dateien, falsches Datum, ungültige Antwort-Nummer) und veröffentlicht die Seite. Ist etwas falsch, bricht er ab und die alte Version bleibt online.
+3. Manuell starten: **Actions → Seite veröffentlichen → Run workflow**
+4. Die Seite ist unter `https://<benutzername>.github.io/jakobs-reading-diary/` erreichbar.
 
 ## Eine neue Geschichte hinzufügen
 

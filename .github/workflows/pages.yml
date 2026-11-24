@@ -1,0 +1,65 @@
+name: Seite veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Code holen
+        uses: actions/checkout@v4
+
+      - name: Geschichten-Dateien prüfen
+        run: |
+          set -e
+          python3 - <<'EOF'
+          import json, os, sys
+          index = json.load(open("stories/index.json", encoding="utf-8"))
+          errors = []
+          for entry in index:
+              path = f"stories/{entry['date']}.json"
+              if not os.path.exists(path):
+                  errors.append(f"{path} fehlt (steht in index.json)")
+                  continue
+              story = json.load(open(path, encoding="utf-8"))
+              if story.get("date") != entry["date"]:
+                  errors.append(f"{path}: Datum passt nicht zum Dateinamen")
+              for i, q in enumerate(story.get("quiz", [])):
+                  if not 0 <= q["answer"] < len(q["options"]):
+                      errors.append(f"{path}: Frage {i+1} hat eine ungültige Antwort-Nummer")
+          if errors:
+              print("\n".join(errors)); sys.exit(1)
+          print(f"{len(index)} Geschichten geprüft – alles in Ordnung.")
+          EOF
+
+      - name: Pages einrichten
+        uses: actions/configure-pages@v5
+
+      - name: Dateien zusammenpacken
+        run: |
+          mkdir _site
+          cp -r index.html style.css app.js .nojekyll stories _site/
+
+      - name: Hochladen
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4
