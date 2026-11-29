@@ -8,6 +8,8 @@
   { "date": "2026-12-02", "title": "Das Fundbüro der verlorenen Dinge", "genre": "Fantasy" },
   { "date": "2026-12-03", "title": "Der Fall des verschwundenen Roboters", "genre": "Detektivgeschichte" },
   { "date": "2026-12-04", "title": "Sturm über der Nordsee", "genre": "Abenteuer auf See" },
-  { "date": "2026-12-05", "title": "Die Nacht der Krampusse", "genre": "Gruselig-spannend" },
-  { "date": "2026-12-06", "title": "Der geheime Nikolaus vom dritten Stock", "genre": "Wintergeschichte" }
+  { "date": "2026-12-05", "title": "Die Glocken am Mühlweg – Teil 1", "genre": "Fortsetzungsgeschichte (Teil 1 von 2)" },
+  { "date": "2026-12-06", "title": "Die Glocken am Mühlweg – Teil 2", "genre": "Fortsetzungsgeschichte (Teil 2 von 2)" },
+  { "date": "2026-12-07", "title": "Die Nacht der Krampusse", "genre": "Gruselig-spannend" },
+  { "date": "2026-12-08", "title": "Der geheime Nikolaus vom dritten Stock", "genre": "Wintergeschichte" }
 ]

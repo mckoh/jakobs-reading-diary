@@ -41,7 +41,9 @@ Die Veröffentlichung läuft automatisch über den Workflow [`.github/workflows/
    }
    ```
 
-   `answer` ist die Position der richtigen Antwort, **beginnend bei 0** (0 = erste Antwort, 1 = zweite …).
+   `answer` ist die Position der richtigen Antwort, **beginnend bei 0** (0 = erste Antwort, 1 = zweite …). Die Seite zeigt die Antworten gemischt an, die Reihenfolge in der Datei ist also egal.
+
+   Bei einer mehrteiligen Geschichte kann man `"continued": true` ergänzen. Dann steht am Ende „Fortsetzung folgt morgen …“ statt „– Ende –“.
 
 2. Die Geschichte in `stories/index.json` eintragen:
 

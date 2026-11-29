@@ -10,6 +10,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Gespeichertes Farbdesign sofort setzen, damit die Seite nicht kurz hell aufblitzt
+    try {
+      var t = localStorage.getItem("lesetagebuch.theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -20,6 +27,7 @@
     <div class="stats" aria-label="Fortschritt">
       <span class="stat" title="Tage in Folge gelesen"><span aria-hidden="true">🔥</span> <b id="stat-streak">0</b><span class="stat-label"> in Folge</span></span>
       <span class="stat" title="Geschichten geschafft"><span aria-hidden="true">⭐</span> <b id="stat-total">0</b><span class="stat-label"> geschafft</span></span>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dunkles Design einschalten" title="Dunkles Design">🌙</button>
     </div>
   </header>
 

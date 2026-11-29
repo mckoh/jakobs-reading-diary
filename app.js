@@ -214,7 +214,7 @@
         <p class="meta">${esc(longDate(date))}${story.genre ? " · " + esc(story.genre) : ""} · ca. ${minutes} Min. Lesezeit</p>
         <h1>${esc(story.title)}</h1>
         <div class="story-body">${story.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
-        <p class="the-end">– Ende –</p>
+        <p class="the-end">${story.continued ? "Fortsetzung folgt morgen …" : "– Ende –"}</p>
       </article>
       <div id="quiz-area"></div>`;
 
@@ -397,8 +397,36 @@
     setTimeout(() => box.remove(), 5500);
   }
 
+  // ---------- Farbdesign (hell / dunkel) ----------
+  const THEME_KEY = "lesetagebuch.theme";
+  const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function currentTheme() {
+    const t = document.documentElement.dataset.theme;
+    if (t === "dark" || t === "light") return t;
+    return darkQuery.matches ? "dark" : "light";
+  }
+  function updateThemeButton() {
+    const btn = document.getElementById("theme-toggle");
+    const dark = currentTheme() === "dark";
+    btn.textContent = dark ? "☀️" : "🌙";
+    btn.title = dark ? "Helles Design" : "Dunkles Design";
+    btn.setAttribute("aria-label", dark ? "Helles Design einschalten" : "Dunkles Design einschalten");
+  }
+  function setupThemeToggle() {
+    document.getElementById("theme-toggle").onclick = () => {
+      const next = currentTheme() === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem(THEME_KEY, next); } catch { /* egal */ }
+      updateThemeButton();
+    };
+    darkQuery.addEventListener("change", updateThemeButton);
+    updateThemeButton();
+  }
+
   // ---------- Start ----------
   async function init() {
+    setupThemeToggle();
     try {
       const res = await fetch("stories/index.json", { cache: "no-cache" });
       storyIndex = await res.json();

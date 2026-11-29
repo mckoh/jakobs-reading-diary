@@ -18,6 +18,24 @@
   color-scheme: light;
 }
 
+:root[data-theme="dark"] {
+  --bg: #1b1814;
+  --paper: #25211c;
+  --ink: #eee6d8;
+  --muted: #a99d8b;
+  --line: #3a342c;
+  --accent: #f08a43;
+  --accent-ink: #1b1814;
+  --accent-soft: #4a2f1c;
+  --good: #5cc983;
+  --good-soft: #1f3a29;
+  --bad: #f07466;
+  --bad-soft: #43221e;
+  --today: #6ea1ff;
+  --shadow: 0 2px 0 rgba(0, 0, 0, .2), 0 8px 24px rgba(0, 0, 0, .3);
+  color-scheme: dark;
+}
+
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #1b1814;
@@ -73,7 +91,14 @@ a { color: var(--accent); }
   font-weight: 800; font-size: 1.35rem;
 }
 .brand-icon { font-size: 1.8rem; }
-.stats { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.stats { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; align-items: center; }
+.theme-toggle {
+  width: 38px; height: 38px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  font-size: 1.15rem; line-height: 1; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.theme-toggle:hover { border-color: var(--accent); }
 .stat {
   background: var(--paper);
   border: 1px solid var(--line);
