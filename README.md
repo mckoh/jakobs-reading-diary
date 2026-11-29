@@ -16,7 +16,7 @@ Die Veröffentlichung läuft automatisch über den Workflow [`.github/workflows/
 1. Einmalig auf GitHub: **Settings → Pages → Build and deployment → Source: *GitHub Actions***
 2. Bei jedem Push auf `main` prüft der Workflow die Geschichten-Dateien (fehlende Dateien, falsches Datum, ungültige Antwort-Nummer) und veröffentlicht die Seite. Ist etwas falsch, bricht er ab und die alte Version bleibt online.
 3. Manuell starten: **Actions → Seite veröffentlichen → Run workflow**
-4. Die Seite ist unter [https://mckoh.github.io/jakobs-reading-diary/[(https://mckoh.github.io/jakobs-reading-diary/) erreichbar.
+4. Die Seite ist unter [https://mckoh.github.io/jakobs-reading-diary/](https://mckoh.github.io/jakobs-reading-diary/) erreichbar.
 
 ## Eine neue Geschichte hinzufügen
 
