@@ -1,4 +1,4 @@
-/* Jakobs Lesetagebuch – reine Client-Seite, keine Abhängigkeiten. */
+/* Kohli Lesetagebuch – reine Client-Seite, keine Abhängigkeiten. */
 (function () {
   "use strict";
 

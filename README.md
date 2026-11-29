@@ -1,4 +1,4 @@
-# Jakobs Lesetagebuch 📖
+# Kohli Lesetagebuch 📖
 
 Eine kleine Webseite für GitHub Pages: Jeden Tag gibt es eine spannende Geschichte (ca. 2 A4-Seiten, rund 1.000 Wörter). Am Ende wartet ein Quiz mit 5 Fragen. Wer genug Fragen richtig beantwortet, bekommt einen Stern im Kalender.
 
