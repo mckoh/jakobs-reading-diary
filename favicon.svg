@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Kohli Lesetagebuch: offenes Buch mit Stern auf orangem Grund -->
+  <rect width="64" height="64" rx="14" fill="#d2601a"/>
+  <!-- Buchseiten -->
+  <path d="M32 24 C25 19 15 18 8 20 V50 C15 48 25 49 32 54 Z" fill="#fffdf8"/>
+  <path d="M32 24 C39 19 49 18 56 20 V50 C49 48 39 49 32 54 Z" fill="#f6efe2"/>
+  <!-- Buchrücken -->
+  <path d="M32 24 V54" stroke="#9c4410" stroke-width="2" stroke-linecap="round"/>
+  <!-- Textzeilen -->
+  <g stroke="#e0c9ad" stroke-width="2.2" stroke-linecap="round">
+    <path d="M13 29 C18 28 23 28.5 27 30"/>
+    <path d="M13 35 C18 34 23 34.5 27 36"/>
+    <path d="M13 41 C18 40 23 40.5 27 42"/>
+    <path d="M37 30 C41 28.5 46 28 51 29"/>
+    <path d="M37 36 C41 34.5 46 34 51 35"/>
+    <path d="M37 42 C41 40.5 46 40 51 41"/>
+  </g>
+  <!-- Stern -->
+  <path d="M32 3 L35.2 10.6 L43.4 11.3 L37.2 16.7 L39 24.7 L32 20.5 L25 24.7 L26.8 16.7 L20.6 11.3 L28.8 10.6 Z" fill="#ffd23f" stroke="#9c4410" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
