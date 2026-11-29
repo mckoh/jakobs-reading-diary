@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-20",
+  "title": "Der Fehler im Handelsfenster",
+  "genre": "Technik",
+  "paragraphs": [
+    "Rafael hatte den Fehler nicht gesucht. Er hatte nur ein Schwert verkaufen wollen.",
+    "Es war ein Sonntagabend kurz vor Weihnachten, draußen schneite es, und Rafael saß wie fast jeden Abend vor seinem alten Laptop und spielte Runenreich. Runenreich war das Spiel, über das in seiner Klasse alle redeten. Eine riesige Fantasywelt mit Burgen, Drachen und Dungeons, in der Millionen Menschen gleichzeitig unterwegs waren. Entwickelt wurde es von einem Studio in Wien, das mit dem Spiel ziemlich berühmt geworden war.",
+    "Das Wichtigste in Runenreich waren die Gegenstände. Rüstungen, Amulette, Waffen. Manche waren so selten, dass man monatelang spielen musste, um eines davon zu finden. Und weil man Gegenstände mit anderen Spielern tauschen konnte, gab es einen regen Handel. Dafür öffneten zwei Spieler ein Handelsfenster, legten ihre Angebote hinein, und erst wenn beide auf Bestätigen klickten, wurde getauscht.",
+    "An diesem Abend wollte Rafael ein Eisschwert gegen einen Heiltrank-Vorrat tauschen. Genau in dem Moment, als er auf Bestätigen klickte, brach sein WLAN kurz zusammen. Das passierte oft, weil der Router im Wohnzimmer stand und Rafaels Zimmer am anderen Ende der Wohnung lag. Nach ein paar Sekunden war die Verbindung wieder da.",
+    "Rafael schaute in sein Inventar und runzelte die Stirn. Die Heiltränke waren da. Aber das Eisschwert auch.",
+    "Zuerst dachte er an einen Anzeigefehler. Er loggte sich aus und wieder ein. Das Schwert war immer noch da. Er schrieb dem anderen Spieler, einem gewissen Kalinor77, eine Nachricht: „Hast du das Schwert bekommen?“ Die Antwort kam sofort: „Nein?? Hab nur meine Tränke verloren. Was soll das?“",
+    "Rafael wurde heiß. Er schickte Kalinor77 schnell die Tränke zurück und schrieb eine Entschuldigung. Dann saß er lange still vor dem Bildschirm und dachte nach.",
+    "Wenn das kein Zufall war, dann war das ein riesiges Problem. Dann konnte jemand, der den Trick kannte, Gegenstände von anderen Spielern bekommen, ohne selbst etwas herzugeben. Man konnte sie im Grunde bestehlen.",
+    "Er wollte es genau wissen. Aber er wollte niemandem schaden. Also lieh er sich am nächsten Tag den Laptop seiner großen Schwester Hanna und erstellte darauf ein zweites Konto. Mit diesem Konto handelte er mit sich selbst, immer und immer wieder. Er probierte es zwanzigmal. Beim achtzehnten Versuch klappte es wieder. Es hing davon ab, in welchem Bruchteil einer Sekunde die Verbindung abbrach.",
+    "Rafael schrieb alles in ein Heft. Jeden Versuch, jede Uhrzeit, was genau passiert war. Er nahm sogar ein Video vom Bildschirm auf.",
+    "Am Mittwoch erzählte er in der Pause seinem Freund Dominik davon. Das war ein Fehler, merkte er sofort.",
+    "„Bist du wahnsinnig?“, rief Dominik und packte ihn an den Schultern. „Weißt du, was du da hast? Du könntest jeden ausnehmen! Die Drachenkrone von diesem Angeber aus der 3b, das Phönixschwert, alles!“",
+    "„Das wäre Diebstahl“, sagte Rafael.",
+    "„Das ist ein Spiel“, sagte Dominik. „Das sind Pixel. Niemand wird verletzt.“",
+    "Rafael sagte nichts. Er musste zugeben, dass der Gedanke verlockend war. Er spielte seit zwei Jahren Runenreich und hatte noch nie einen legendären Gegenstand gefunden. Andere schon. Leute, die stundenlang angeberische Videos davon posteten.",
+    "Am Abend saß er wieder vor dem Laptop. Im Marktplatz von Runenreich bot jemand die Drachenkrone zum Tausch an. Rafael öffnete das Handelsfenster. Seine Hand lag auf der Maus. Er musste nur im richtigen Moment das WLAN an seinem Laptop ausschalten.",
+    "Dann dachte er an Kalinor77. An das „Nein??“ mit den zwei Fragezeichen. Hinter jedem Spielernamen saß ein Mensch. Irgendwer, der vielleicht genauso lange für seine Drachenkrone gespielt hatte wie Rafael für alles, was er besaß. Pixel oder nicht, es war trotzdem jemandes Arbeit.",
+    "Rafael schloss das Handelsfenster.",
+    "Dann ging er ins Wohnzimmer zu seinem Vater, der gerade die Nachrichten schaute, und erzählte ihm alles.",
+    "Sein Vater arbeitete in einer Bank und hatte keine Ahnung von Computerspielen. Aber er hörte aufmerksam zu. Am Ende sagte er: „Das heißt auf Englisch Responsible Disclosure. Wenn jemand eine Sicherheitslücke findet, meldet er sie zuerst heimlich dem Hersteller, damit der sie reparieren kann, bevor Böse sie ausnutzen. Bei uns in der Bank machen das Fachleute genauso.“ Er klopfte Rafael auf die Schulter. „Komm, wir schauen, wo man das meldet.“",
+    "Auf der Website des Studios fanden sie eine eigene Seite für Sicherheitslücken. Dort stand, dass man Fehler nicht öffentlich posten, sondern direkt über ein Formular melden solle. Rafael beschrieb alles, so genau er konnte, mit Uhrzeiten aus seinem Heft, dem Video und dem Hinweis, dass er es nur zwischen seinen eigenen zwei Konten getestet hatte. Sein Vater las alles noch einmal durch und schickte es ab.",
+    "Zwei Tage lang passierte nichts. Rafael begann zu glauben, dass niemand seine Meldung gelesen hatte. Dominik sprach kaum mit ihm und nannte ihn den Heiligen Rafael.",
+    "Am Freitag kam eine E-Mail. Sie war an seinen Vater adressiert, weil Rafael noch minderjährig war, und sie stammte von der Chefin der Sicherheitsabteilung.",
+    "Sie schrieb, dass Rafaels Meldung die genaueste gewesen sei, die sie in diesem Jahr bekommen hätten. Dank seines Videos hätten die Programmierer den Fehler in wenigen Stunden gefunden. Und dann kam ein Satz, bei dem Rafael den Atem anhielt: Seit etwa einer Woche hätten einige Spieler die Lücke bereits heimlich ausgenutzt. Durch Rafaels Beschreibung habe man nun alle betroffenen Handelsvorgänge erkennen und den bestohlenen Spielern ihre Gegenstände zurückgeben können. Die Betrüger-Konten seien gesperrt.",
+    "Am Ende der Mail stand eine Einladung. Rafael und seine Familie sollten in den Weihnachtsferien das Studio in Wien besuchen. Und weil man dort fand, dass Ehrlichkeit belohnt werden sollte, gab es noch etwas: Im nächsten Update würde es in der Hauptstadt von Runenreich eine neue Figur geben. Einen alten Wächter am Marktplatz, der darauf aufpasst, dass beim Handeln niemand betrogen wird. Sein Name: Rafael der Aufrichtige.",
+    "Am Montag nach dem Update kam Dominik in der Schule auf ihn zu. Er sah ein bisschen verlegen aus.",
+    "„Mein Cousin hat gestern sein Phönixschwert zurückbekommen“, sagte er. „Das war ihm letzte Woche geklaut worden. Er hat nicht gewusst, wie.“ Er kratzte sich am Kopf. „Jetzt weiß ich es.“",
+    "„Und?“, fragte Rafael.",
+    "Dominik grinste schief. „Und ich hab heute zehn Minuten vor deinem Wächter gestanden und ihn angeschaut. Der hat sogar deine blöde Frisur.“"
+  ],
+  "quiz": [
+    {
+      "question": "Was passierte, als Rafael beim Tausch auf Bestätigen klickte?",
+      "options": [
+        "Der Laptop stürzte ab.",
+        "Sein Vater kam ins Zimmer.",
+        "Der Strom fiel in der ganzen Wohnung aus.",
+        "Sein WLAN brach kurz zusammen."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Wie testete Rafael den Fehler, ohne jemandem zu schaden?",
+      "options": [
+        "Er handelte mit einem zweiten eigenen Konto auf dem Laptop seiner Schwester.",
+        "Er bat Dominik, ihm Gegenstände zu leihen.",
+        "Er testete es nur mit wertlosen Gegenständen fremder Spieler.",
+        "Er ließ seinen Vater den Test machen."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Wie nannte Dominik Rafael, nachdem dieser den Fehler gemeldet hatte?",
+      "options": [
+        "Den Wächter",
+        "Den Heiligen Rafael",
+        "Den Spielverderber",
+        "Den Petzer"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Warum war Rafaels Meldung für das Studio besonders hilfreich?",
+      "options": [
+        "Weil er den Fehler selbst repariert hatte",
+        "Weil er die Namen aller Betrüger kannte",
+        "Weil sie so genau war und ein Video enthielt",
+        "Weil er sie in den sozialen Medien veröffentlicht hatte"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Welche Belohnung bekam Rafael im Spiel?",
+      "options": [
+        "Die Drachenkrone",
+        "Eine Figur, die nach ihm benannt wurde: Rafael der Aufrichtige",
+        "Ein Jahr kostenloses Spielen",
+        "Ein eigenes Schloss in der Hauptstadt"
+      ],
+      "answer": 1
+    }
+  ]
+}

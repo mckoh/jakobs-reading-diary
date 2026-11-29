@@ -11,5 +11,21 @@
   { "date": "2026-12-05", "title": "Die Glocken am Mühlweg – Teil 1", "genre": "Fortsetzungsgeschichte (Teil 1 von 2)" },
   { "date": "2026-12-06", "title": "Die Glocken am Mühlweg – Teil 2", "genre": "Fortsetzungsgeschichte (Teil 2 von 2)" },
   { "date": "2026-12-07", "title": "Die Nacht der Krampusse", "genre": "Gruselig-spannend" },
-  { "date": "2026-12-08", "title": "Der geheime Nikolaus vom dritten Stock", "genre": "Wintergeschichte" }
+  { "date": "2026-12-08", "title": "Der geheime Nikolaus vom dritten Stock", "genre": "Wintergeschichte" },
+  { "date": "2026-12-09", "title": "Bilder vom Rand des Himmels", "genre": "Wissenschaft & Erfinden" },
+  { "date": "2026-12-10", "title": "Die Wasserschalen von Eschenfels", "genre": "Mittelalter" },
+  { "date": "2026-12-11", "title": "Im Bauch des Gletschers", "genre": "Abenteuer" },
+  { "date": "2026-12-12", "title": "Schach heißt Schach", "genre": "Freundschaft" },
+  { "date": "2026-12-13", "title": "Zehn Minuten mit dem All", "genre": "Weltraum" },
+  { "date": "2026-12-14", "title": "Die Amphoren in der Bucht", "genre": "Abenteuer am Meer" },
+  { "date": "2026-12-15", "title": "Ein Foto aus dem Jahr 1926", "genre": "Zeitreise" },
+  { "date": "2026-12-16", "title": "Kasis erste echte Suche", "genre": "Tiere und Rettung" },
+  { "date": "2026-12-17", "title": "Wenn die Turmbläser spielen", "genre": "Krimi" },
+  { "date": "2026-12-18", "title": "Das Lied im Regenwald", "genre": "Expedition" },
+  { "date": "2026-12-19", "title": "Achtundfünfzig Meter", "genre": "Sport" },
+  { "date": "2026-12-20", "title": "Der Fehler im Handelsfenster", "genre": "Technik" },
+  { "date": "2026-12-21", "title": "Der Name im Sand", "genre": "Archäologie" },
+  { "date": "2026-12-22", "title": "Luna kennt den Weg", "genre": "Norden" },
+  { "date": "2026-12-23", "title": "Der letzte Zug vor Weihnachten", "genre": "Abenteuer" },
+  { "date": "2026-12-24", "title": "Die Nacht, in der Schattau leuchtete", "genre": "Heiligabend" }
 ]
