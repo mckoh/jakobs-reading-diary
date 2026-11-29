@@ -1,5 +1,13 @@
 [
   { "date": "2026-11-24", "title": "Das Leuchten im alten Stollen", "genre": "Abenteuer" },
   { "date": "2026-11-25", "title": "Die Botschaft im Bibliotheksbuch", "genre": "Krimi & Rätsel" },
-  { "date": "2026-11-26", "title": "Notlandung auf Kepler-7", "genre": "Science-Fiction" }
+  { "date": "2026-11-26", "title": "Notlandung auf Kepler-7", "genre": "Science-Fiction" },
+  { "date": "2026-11-29", "title": "Die Spur im Neuschnee", "genre": "Tierabenteuer" },
+  { "date": "2026-11-30", "title": "Der Torwart, der nicht springen wollte", "genre": "Sport" },
+  { "date": "2026-12-01", "title": "Der Bote von Veldidena", "genre": "Historisches Abenteuer" },
+  { "date": "2026-12-02", "title": "Das Fundbüro der verlorenen Dinge", "genre": "Fantasy" },
+  { "date": "2026-12-03", "title": "Der Fall des verschwundenen Roboters", "genre": "Detektivgeschichte" },
+  { "date": "2026-12-04", "title": "Sturm über der Nordsee", "genre": "Abenteuer auf See" },
+  { "date": "2026-12-05", "title": "Die Nacht der Krampusse", "genre": "Gruselig-spannend" },
+  { "date": "2026-12-06", "title": "Der geheime Nikolaus vom dritten Stock", "genre": "Wintergeschichte" }
 ]

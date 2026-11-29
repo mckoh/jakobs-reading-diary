@@ -290,10 +290,10 @@
           ${qs.map((q, i) => `
             <fieldset class="question" data-q="${i}">
               <legend>${i + 1}. ${esc(q.question)}</legend>
-              ${q.options.map((o, j) => `
+              ${shuffledOrder(q.options.length, `${date}#${i}`).map((j) => `
                 <label class="option">
                   <input type="radio" name="q${i}" value="${j}" ${alreadyDone && j === q.answer ? "checked" : ""} ${alreadyDone ? "disabled" : ""}>
-                  <span>${esc(o)}</span>
+                  <span>${esc(q.options[j])}</span>
                 </label>`).join("")}
             </fieldset>`).join("")}
           <div id="quiz-result" aria-live="polite"></div>
@@ -304,7 +304,7 @@
     const form = container.querySelector("#quiz-form");
     if (alreadyDone) {
       form.querySelectorAll(".question").forEach((fs, i) =>
-        fs.querySelectorAll(".option")[qs[i].answer].classList.add("right"));
+        fs.querySelector(`input[value="${qs[i].answer}"]`).closest(".option").classList.add("right"));
       return;
     }
 
@@ -332,9 +332,10 @@
         if (ok) score++;
         fs.classList.toggle("is-right", ok);
         fs.classList.toggle("is-wrong", !ok);
-        fs.querySelectorAll(".option").forEach((o, j) => {
-          o.classList.toggle("right", ok && j === answers[i]);
-          o.classList.toggle("wrong", !ok && j === answers[i]);
+        fs.querySelectorAll(".option").forEach((o) => {
+          const chosen = Number(o.querySelector("input").value) === answers[i];
+          o.classList.toggle("right", ok && chosen);
+          o.classList.toggle("wrong", !ok && chosen);
         });
       });
 
@@ -358,6 +359,26 @@
       }
       result.scrollIntoView({ behavior: "smooth", block: "center" });
     };
+  }
+
+  // Antworten gemischt anzeigen – pro Frage immer gleich, damit sich
+  // die Reihenfolge beim erneuten Versuch nicht ändert.
+  function shuffledOrder(n, seedText) {
+    let seed = 0;
+    for (const c of seedText) seed = (seed * 31 + c.charCodeAt(0)) >>> 0;
+    const rand = () => {
+      seed = (seed + 0x6d2b79f5) >>> 0;
+      let t = seed;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+    const order = [...Array(n).keys()];
+    for (let i = n - 1; i > 0; i--) {
+      const j = Math.floor(rand() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    return order;
   }
 
   function confetti() {
